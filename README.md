@@ -24,13 +24,13 @@ Comparer les boutiques et les produits afin d'éclairer les décisions sur les p
 ## Outils
 - **SQL Server** : stockage des données
 - **Power Query** : nettoyage des données
-- **Power BI et DAX** : indicateurs et tableau de bord
+- **Power BI** :  tableau de bord
 
 ## Étapes
 1. Création de la base de données dans SQL Server
 2. Importation dans Power BI
 3. Nettoyage des données avec Power Query
-4. Création des mesures DAX et des visuels
+
 
 ## Auteur
 **Brahim Annour**
